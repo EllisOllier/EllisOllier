@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @EllisOllier
 - 👀 I’m interested in becoming a full stack developer
-- 🌱 I'm currently learning NextJS
+- 🌱 I'm currently learning Golang and building a SaaS App
 - 👨‍💻 I'm currently studying Software Engineering (BSc Hons)
 - 📫 You can reach me on discord @ellis.dev
 
