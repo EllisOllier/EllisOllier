@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @EllisOllier
 - 👀 I’m interested in becoming a full stack developer
-- 🌱 I'm currently learning Golang and building a SaaS App
+- 🌱 I'm currently building a miata maintenance tracker
 - 👨‍💻 I'm currently studying Software Engineering (BSc Hons)
-- 📫 You can reach me on discord @ellis.dev
+- 📫 You can reach me on discord @ellis.dev (not really in use)
 
 <!---
 EllisOllier/EllisOllier is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
